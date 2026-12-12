@@ -48,13 +48,13 @@ def render_block(
     if block_type == "paragraph":
         return (
             '<p style="margin:0 0 14px;line-height:1.85;font-size:16px;'
-            'color:#252525;text-align:justify;letter-spacing:0.02em;">'
+            'color:#252525;text-align:left;overflow-wrap:anywhere;">'
             f'{inline_text(block["text"])}</p>'
         )
     if block_type == "subheading":
         return (
-            '<h3 style="margin:22px 0 10px;font-size:18px;line-height:1.5;'
-            'color:#24567a;font-weight:700;">'
+            '<h3 style="margin:24px 0 10px;font-size:18px;line-height:1.55;'
+            'color:#12635f;font-weight:700;">'
             f'{inline_text(block["text"])}</h3>'
         )
     if block_type == "callout":
@@ -85,7 +85,7 @@ def render_block(
             f'<img src="{html.escape(src, quote=True)}" alt="{html.escape(figure["alt"], quote=True)}" '
             f'data-asset-id="{html.escape(figure["asset_id"], quote=True)}" '
             'style="display:block;width:100%;max-width:677px;height:auto;margin:0 auto;" />'
-            '<p style="margin:8px 0 0;line-height:1.55;font-size:12px;color:#777;text-align:center;">'
+            '<p style="margin:8px 0 0;line-height:1.7;font-size:14px;color:#535f69;text-align:left;overflow-wrap:anywhere;">'
             f'{inline_text(figure["caption"])}</p>'
             '</section>'
         )
@@ -107,8 +107,8 @@ def render_article(
         '<p style="margin:0 0 16px;font-size:13px;line-height:1.6;color:#777;">'
         f'作者：{inline_text(article["author"])}</p>',
         '<section data-role="digest" style="margin:0 0 24px;padding:14px 16px;'
-        'background:#f7f8fa;border-radius:6px;">'
-        '<p style="margin:0;font-size:14px;line-height:1.75;color:#555;">'
+        'background:#f7f8fa;border-left:3px solid #387783;border-radius:4px;">'
+        '<p style="margin:0;font-size:16px;line-height:1.75;color:#334a59;">'
         f'{inline_text(article["digest"])}</p></section>',
     ]
 
@@ -130,7 +130,7 @@ def render_article(
         citation = inline_text(reference["citation"])
         parts.append(
             '<p style="margin:0 0 9px;padding-left:1.6em;text-indent:-1.6em;'
-            f'font-size:13px;line-height:1.65;color:#555;">[{index}] {citation}</p>'
+            f'font-size:13px;line-height:1.65;color:#555;overflow-wrap:anywhere;">[{index}] {citation}</p>'
         )
     parts.append('</section>')
     rendered = "\n".join(parts)

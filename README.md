@@ -9,7 +9,13 @@
 
 插件只支持在用户明确批准后保存到公众号草稿箱，不包含自动发表、群发、删除或覆盖线上内容的功能。
 
-当前稳定版本：[v0.8.2](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.8.2)。
+当前稳定版本：[v0.9.0](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.9.0)。
+
+### v0.9.0 更新
+
+- 导读提出论文最值得关注的问题，研究速览交代设计和发现。结果小标题点明比较对象和方向，解读回到主图、关键统计量和影响结论的反例。
+- 写作与质检按需查证，新增只读工具 `scripts/editorial_scan.py`，可对照最多五篇旧稿的导读与小标题，减少重复读取。研究结论只取自本篇已核验的材料。
+- 手机端导读和正文采用 16 px，图注采用 14 px 并左对齐。继续使用 Schema 8、原有队列、全文核验和草稿审批流程。
 
 ### v0.8.2 更新
 
@@ -74,7 +80,13 @@ WECHAT_APP_SECRET=<your-app-secret>
 
 The plugin can save an explicitly approved draft, but it does not implement automatic publishing, mass sending, deletion, or overwriting of live content.
 
-Current stable release: [v0.8.2](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.8.2).
+Current stable release: [v0.9.0](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.9.0).
+
+### What's new in v0.9.0
+
+- The digest introduces the paper's central question. The overview gives the design and finding. Results headings identify comparisons and directions, and interpretation connects figures, statistics and counterevidence.
+- Writing and QA reuse verified evidence. The read-only `scripts/editorial_scan.py` compares openings and headings from up to five earlier articles for style. Scientific claims still require evidence from the current study.
+- Mobile layouts use 16 px text in the digest and body with left-aligned 14 px captions. Schema 8, the queue, full-text checks and explicit draft approval remain in place.
 
 ### What's new in v0.8.2
 

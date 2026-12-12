@@ -7,9 +7,11 @@
 
 插件只支持保存草稿，不包含自动发表、群发、删除或覆盖线上内容的功能。
 
-当前稳定版本：[v0.8.2](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.8.2)。
+当前稳定版本：[v0.9.0](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.9.0)。
 
-版本8重点减少批量文章中的模板痕迹：灰框根据论文内容动态选择陈述、反差、开放问题或自问自答，问句不作为默认格式；研究速览再说明研究怎样开展及主要发现。结语首先收束论文增加的认识，MRI 或研究设计启示只有在带来论文特异的新信息时才自然写入，第二段不是必选项。
+v0.9.0 继续使用 Schema 8。新版加入只读风格对照、按需证据复核和适合手机阅读的图注。
+
+Schema 8 重点减少批量文章中的模板痕迹：灰框根据论文内容动态选择陈述、反差、开放问题或自问自答，问句不作为默认格式；研究速览再说明研究怎样开展及主要发现。结语首先收束论文增加的认识，MRI 或研究设计启示只有在带来论文特异的新信息时才自然写入，第二段不是必选项。
 
 ## 能力
 
@@ -196,9 +198,11 @@ python scripts\workflow_state_db.py source-status --cycle-id <cycle-id>
 
 The plugin is draft-only. It does not implement automatic publishing, mass sending, deletion, or overwriting of live content.
 
-Current stable release: [v0.8.2](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.8.2).
+Current stable release: [v0.9.0](https://github.com/Learner97/mri-wechat-publisher/releases/tag/v0.9.0).
 
-Version 8 specifically reduces template artifacts across article batches. The grey digest selects a statement, contrast, open question, or question with an answer from the paper itself, with no default question form; Research Overview then explains how the study was conducted and what it found. Closing first states what the study adds. MRI or study-design implications appear only when they contribute paper-specific information, and a second paragraph is never mandatory.
+v0.9.0 retains Schema 8 and adds read-only style comparisons, targeted evidence checks and mobile-friendly captions.
+
+Schema 8 specifically reduces template artifacts across article batches. The grey digest selects a statement, contrast, open question, or question with an answer from the paper itself, with no default question form; Research Overview then explains how the study was conducted and what it found. Closing first states what the study adds. MRI or study-design implications appear only when they contribute paper-specific information, and a second paragraph is never mandatory.
 
 ## Capabilities
 

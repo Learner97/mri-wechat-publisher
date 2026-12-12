@@ -1,6 +1,6 @@
 {
   "name": "mri-wechat-publisher",
-  "version": "0.8.2+codex.20260819090959",
+  "version": "0.9.0",
   "description": "Turn verified MRI studies into concise, low-redundancy WeChat articles with decisive statistics, interpretation-aware language, mobile-readable figures, and draft-only delivery.",
   "author": {
     "name": "Solel",
